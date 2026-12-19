@@ -13,3 +13,6 @@ Substitua o `index.html` pela nova versão e faça commit na branch `main`. O wo
 ## Observação
 
 Este repositório é público e o site contém fotos e mensagens pessoais. Qualquer pessoa com o endereço do repositório ou do site pode visualizar e copiar esses arquivos.
+
+
+Última verificação de publicação: configuração do GitHub Pages confirmada pelo proprietário.
